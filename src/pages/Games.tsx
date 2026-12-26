@@ -54,11 +54,6 @@ export default function Games() {
     }
   ];
 
-  const stats = [
-    { icon: Users, label: 'Active Players', value: '2,847' },
-    { icon: Trophy, label: 'Games Completed', value: '12,493' },
-    { icon: Star, label: 'Average Rating', value: '4.8/5' }
-  ];
 
   return (
     <div className="space-y-8">
@@ -76,21 +71,7 @@ export default function Games() {
         </p>
       </div>
 
-      {/* Stats */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
-        {stats.map((stat, index) => (
-          <Card key={index} className="bg-card/50 backdrop-blur-sm border-border/50">
-            <CardContent className="p-6 text-center">
-              <div className="flex items-center justify-center gap-2 mb-2">
-                <stat.icon className="h-5 w-5 text-primary" />
-                <span className="text-2xl font-bold text-foreground">{stat.value}</span>
-              </div>
-              <p className="text-sm text-muted-foreground">{stat.label}</p>
-            </CardContent>
-          </Card>
-        ))}
-      </div>
-
+    
       {/* Games Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
         {games.map((game) => (
